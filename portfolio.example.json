@@ -1,0 +1,29 @@
+{
+  "updated": "YYYY-MM-DD",
+  "source": "IBKR TWS export / manual",
+  "total_assets": null,
+  "holdings": [
+    {
+      "ticker": "AAPL", "type": "stock", "category": "消费电子",
+      "shares": 10, "cost": 150.00, "cost_basis": 1500.00,
+      "market_value": 1650.00, "unrealized_pnl": 150.00
+    },
+    {
+      "ticker": "QQQ", "type": "ETF", "category": "大盘",
+      "shares": 5, "cost": 500.00, "cost_basis": 2500.00,
+      "market_value": 2750.00, "unrealized_pnl": 250.00
+    }
+  ],
+  "closed_since_YYYY-MM-DD": [],
+  "category_weights": {
+    "消费电子 (AAPL)": "~15%",
+    "大盘ETF (QQQ)": "~25%"
+  },
+  "unrealized_summary": {
+    "total_unrealized": 400.00,
+    "top_winners": "AAPL +150, QQQ +250",
+    "top_losers": ""
+  },
+  "focus_tickers": ["AAPL"],
+  "changes_since_YYYY-MM-DD": "初始持仓"
+}
